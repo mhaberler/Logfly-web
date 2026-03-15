@@ -214,7 +214,7 @@ function loadFlightAnimation() {
         trailColor: [245, 176, 39, 255],  // #F5B027 golden/orange
         trailWidth: 3,
         multiplier: speedMultiplier.value,
-        billboardImage: '/paraglider-icon3.svg',
+        billboardImage: `${import.meta.env.BASE_URL}paraglider-icon3.svg`,
         billboardScale: 0.8
     });
 
