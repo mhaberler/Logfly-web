@@ -1,6 +1,5 @@
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/mhaberler/Logfly-web)
 
-
 # logfly-web
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -42,4 +41,4 @@ npm run build
 
 ## DeepWiki Analysis
 
-https://deepwiki.com/badge-maker?url=https%3A%2F%2Fdeepwiki.com%2Fmhaberler%2FLogfly-web
+https://deepwiki.com/mhaberler/Logfly-web
